@@ -352,9 +352,38 @@ background-color: #dbb989;
 
 .qiki_eagerly_showing_off {
   position: absolute;
+  scale: 1.7;
   z-index: 2;
-  top: 67.5rem;
-  right: 10%;
+  top: 65rem;
+  right: -6%;
   width: clamp(9rem, 22vw, 22rem);
   height: auto;
 }
+
+.qiki-cta-scene {
+  position: relative;
+  margin-inline: calc(50% - 50vw);
+  min-height: clamp(24rem, 52vw, 38rem);
+  width: 100vw; /*MAKES THE CONTAINER THE LENGTH OF THE SCREEN */
+}
+
+.qiki-cta-scene__image--left { /* easel */
+  position: absolute;
+  left: 0;
+  bottom: -48px;
+}
+.qiki-cta-scene__image--center { /* qiki holding button */
+  position: absolute;
+  bottom: -48px;
+  left: 50%; /* perfectly aligns with the button holy shit */
+}
+
+.qiki-cta-scene__cta-image { /* button */
+  z-index: 2;
+}
+
+.qiki-cta-scene__image--right { /* cabinet */
+position: absolute;
+  right: 0; /*stays glued to the edge */
+  bottom: -48px;
+  }

@@ -86,6 +86,9 @@ while (have_rows('page_modules')) : the_row();
 
       case 'qiki_eagerly_showing_off':
       get_template_part('template-parts/flex/layout', 'qiki-eagerly-showing-off'); break;
+
+      case 'qiki_calling_to_action':
+      get_template_part('template-parts/flex/layout', 'qiki-calling-to-action'); break;
   }
 
   if (function_exists('section_close')) {

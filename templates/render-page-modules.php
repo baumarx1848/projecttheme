@@ -93,6 +93,9 @@ while (have_rows('page_modules')) : the_row();
 
       case 'article_header':
       get_template_part('template-parts/flex/layout', 'article-header'); break;
+
+      case 'galerie_02':
+      get_template_part('template-parts/flex/layout', 'galerie-02'); break;
   }
 
   if (function_exists('section_close')) {

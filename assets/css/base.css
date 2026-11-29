@@ -109,6 +109,12 @@ a:hover {color: #C7A370; text-decoration: none; }
 width: 20%;
 }
 
+@media (min-width: 992px) {
+  .galerie_02 .col-lg-3 {
+    width: 20%;
+  }
+}
+
 /* accordion !!!! */
 .accordion-body , .accordion-item /* contents of the accordeon */
 {
@@ -231,7 +237,7 @@ width: 20%;
 /* accordion !!!! */
 
 .qiki_putting_up_image .container-lg {
-  margin-top: -260px;
+  margin-top: -300px;
   max-width: 120%;
   align-content: center;
   position: relative; /* allows an item to appear atop of one another, even if it's in front-end below it */
@@ -239,26 +245,26 @@ width: 20%;
 }
 
 .gallery-item-1 .ratio { /*chessimg*/
-  height: 250px;
+  height: 287px;
 }
 
 .gallery-item-2 .ratio { /*blobject img*/
-  height: 230px;
+  height: 302px;
   margin-top: 60px;
 }
 
 .gallery-item-3 .ratio { /*duckimg*/
-  height: 240px;
+  height: 296px;
   margin-top: -20px;
 }
 
 .gallery-item-4 .ratio {/*sweater img*/
-  height: 250px;
+  height: 291px;
   margin-top: 20px;
 }
 
 .gallery-item-5 .ratio { /*monalisa img*/
-  height: 232px;
+  height: 294px;
 }
 
 section.text_1col:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) {

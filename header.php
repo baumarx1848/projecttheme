@@ -10,19 +10,32 @@
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 <div id="page" class="site">
+<?php
+$header_title = 'Welcome to Qikidepia';
+$header_tagline = 'The free sister-encyclopedia that anyone can illustrate.';
+$header_wikipedia_image = 'assets/images/Wikipedia Hyperlink_Final.svg';
+$header_wikipedia_url = 'https://en.wikipedia.org/';
+
+if ( is_page('volunteer-page') ) {
+  $header_title = 'Become a part of our canvas!';
+  $header_tagline = 'a picture can be worth a thousand words, after all';
+  $header_wikipedia_image = 'assets/images/WIKIPEDIA_DONATION_HYPERLINK.svg';
+  $header_wikipedia_url = 'https://donate.wikimedia.org';
+}
+?>
 
   <header id="masthead" class="site-header">
     <a class="header-wikipedia"
-       href="https://en.wikipedia.org/"
+       href="<?php echo esc_url($header_wikipedia_url); ?>"
        aria-label="<?php esc_attr_e('Visit Wikipedia', 'projecttheme'); ?>">
-      <img src="<?php echo esc_url(get_theme_file_uri('assets/images/Wikipedia Hyperlink_Final.svg')); ?>" alt="">
+      <img src="<?php echo esc_url(get_theme_file_uri($header_wikipedia_image)); ?>" alt="">
     </a>
 
     <div class="site-branding">
       <a href="<?php echo esc_url(home_url('/')); ?>" rel="home">
-        <h1>Welcome to Qikidepia</h1>
+        <h1><?php echo esc_html($header_title); ?></h1>
       </a>
-      <h2>The free sister-encyclopedia that anyone can illustrate.</h2>
+      <h2><?php echo esc_html($header_tagline); ?></h2>
     </div><!-- .site-branding -->
 
     <nav id="site-navigation" class="main-navigation">

@@ -18,6 +18,8 @@ $read_aloud_icon = get_template_directory_uri() . '/assets/images/Read_Aloud.svg
     $cover_id = (int) ($it['cover_image'] ?? 0);
     $gallery_ids = $it['gallery'] ?? [];
     $gallery_ids = is_array($gallery_ids) ? array_filter(array_map('intval', $gallery_ids)) : [];
+    $gallery_see_also_ids = $it['gallery_see_also'] ?? [];
+    $gallery_see_also_ids = is_array($gallery_see_also_ids) ? array_filter(array_map('intval', $gallery_see_also_ids)) : [];
   ?>
   <div class="accordion-item">
     <h2 class="accordion-header" id="<?php echo esc_attr($heading_id); ?>">
@@ -40,6 +42,32 @@ $read_aloud_icon = get_template_directory_uri() . '/assets/images/Read_Aloud.svg
           <div class="accordion-article-main <?php echo $cover_id ? 'has-cover' : ''; ?>">
             <div class="accordion-article-copy">
               <div class="rte"><?php echo wp_kses_post($it['body'] ?? ''); ?></div>
+              <?php if ($gallery_ids): ?>
+                <div class="accordion-gallery" role="group" aria-label="<?php esc_attr_e('Artikelbilder', 'projecttheme'); ?>">
+                  <?php foreach ($gallery_ids as $gallery_id): ?>
+                    <?php $gallery_caption = wp_get_attachment_caption($gallery_id); ?>
+                    <figure class="accordion-gallery-item">
+                      <?php echo wp_get_attachment_image($gallery_id, 'medium_large', false, ['class' => 'accordion-article-image', 'loading' => 'lazy', 'decoding' => 'async']); ?>
+                      <?php if ($gallery_caption): ?>
+                        <figcaption><?php echo esc_html($gallery_caption); ?></figcaption>
+                      <?php endif; ?>
+                    </figure>
+                  <?php endforeach; ?>
+                </div>
+              <?php endif; ?>
+              <?php if ($gallery_see_also_ids): ?>
+                <div class="accordion-gallery accordion-gallery--see-also" role="group" aria-label="<?php esc_attr_e('Weitere Artikelbilder', 'projecttheme'); ?>">
+                  <?php foreach ($gallery_see_also_ids as $gallery_id): ?>
+                    <?php $gallery_caption = wp_get_attachment_caption($gallery_id); ?>
+                    <figure class="accordion-gallery-item">
+                      <?php echo wp_get_attachment_image($gallery_id, 'medium_large', false, ['class' => 'accordion-article-image', 'loading' => 'lazy', 'decoding' => 'async']); ?>
+                      <?php if ($gallery_caption): ?>
+                        <figcaption><?php echo esc_html($gallery_caption); ?></figcaption>
+                      <?php endif; ?>
+                    </figure>
+                  <?php endforeach; ?>
+                </div>
+              <?php endif; ?>
             </div>
             <?php if ($cover_id): ?>
               <?php $cover_caption = wp_get_attachment_caption($cover_id); ?>
@@ -51,19 +79,7 @@ $read_aloud_icon = get_template_directory_uri() . '/assets/images/Read_Aloud.svg
               </figure>
             <?php endif; ?>
           </div>
-          <?php if ($gallery_ids): ?>
-            <div class="accordion-gallery" role="group" aria-label="<?php esc_attr_e('Artikelbilder', 'projecttheme'); ?>">
-              <?php foreach ($gallery_ids as $gallery_id): ?>
-                <?php $gallery_caption = wp_get_attachment_caption($gallery_id); ?>
-                <figure class="accordion-gallery-item">
-                  <?php echo wp_get_attachment_image($gallery_id, 'medium_large', false, ['class' => 'accordion-article-image', 'loading' => 'lazy', 'decoding' => 'async']); ?>
-                  <?php if ($gallery_caption): ?>
-                    <figcaption><?php echo esc_html($gallery_caption); ?></figcaption>
-                  <?php endif; ?>
-                </figure>
-              <?php endforeach; ?>
-            </div>
-          <?php endif; ?>
+
         </div>
       </div>
     </div>

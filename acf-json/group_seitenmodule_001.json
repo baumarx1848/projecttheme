@@ -1205,8 +1205,8 @@
                                 },
                                 {
                                     "key": "field_6afc42f6088a8",
-                                    "label": "",
-                                    "name": "",
+                                    "label": "cover_image",
+                                    "name": "cover_image",
                                     "aria-label": "",
                                     "type": "image",
                                     "instructions": "",
@@ -1229,6 +1229,64 @@
                                     "max_size": "",
                                     "mime_types": "",
                                     "allow_in_bindings": 0,
+                                    "preview_size": "medium",
+                                    "parent_repeater": "field_acc_items"
+                                },
+                                {
+                                    "key": "field_6b0c1acb41758",
+                                    "label": "gallery",
+                                    "name": "gallery",
+                                    "aria-label": "",
+                                    "type": "gallery",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "library": "all",
+                                    "min": "",
+                                    "max": "",
+                                    "min_width": "",
+                                    "min_height": "",
+                                    "min_size": "",
+                                    "max_width": "",
+                                    "max_height": "",
+                                    "max_size": "",
+                                    "mime_types": "",
+                                    "insert": "append",
+                                    "preview_size": "medium",
+                                    "parent_repeater": "field_acc_items"
+                                },
+                                {
+                                    "key": "field_6b0c69c787db4",
+                                    "label": "gallery_see_also",
+                                    "name": "gallery_see_also",
+                                    "aria-label": "",
+                                    "type": "gallery",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "library": "all",
+                                    "min": "",
+                                    "max": "",
+                                    "min_width": "",
+                                    "min_height": "",
+                                    "min_size": "",
+                                    "max_width": "",
+                                    "max_height": "",
+                                    "max_size": "",
+                                    "mime_types": "",
+                                    "insert": "append",
                                     "preview_size": "medium",
                                     "parent_repeater": "field_acc_items"
                                 }
@@ -1673,8 +1731,8 @@
                                 "id": ""
                             },
                             "uploader": "",
-                            "return_format": "id",
-                            "library": "all",
+                            "return_format": "",
+                            "library": "",
                             "acfe_thumbnail": 0,
                             "min_width": "",
                             "min_height": "",
@@ -1701,8 +1759,8 @@
                                 "id": ""
                             },
                             "uploader": "",
-                            "return_format": "id",
-                            "library": "all",
+                            "return_format": "",
+                            "library": "",
                             "acfe_thumbnail": 0,
                             "min_width": "",
                             "min_height": "",
@@ -1729,8 +1787,8 @@
                                 "id": ""
                             },
                             "uploader": "",
-                            "return_format": "id",
-                            "library": "all",
+                            "return_format": "",
+                            "library": "",
                             "acfe_thumbnail": 0,
                             "min_width": "",
                             "min_height": "",
@@ -1756,8 +1814,56 @@
                                 "class": "",
                                 "id": ""
                             },
-                            "return_format": "array",
+                            "return_format": "",
                             "allow_in_bindings": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_6b0c5086e5b60": {
+                    "key": "layout_6b0c5086e5b60",
+                    "name": "article_header",
+                    "label": "Article_Header",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6b0c5090e5b62",
+                            "label": "Article_Header_Image",
+                            "name": "article_header_image",
+                            "aria-label": "",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "uploader": "",
+                            "return_format": "id",
+                            "library": "all",
+                            "acfe_thumbnail": 0,
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "",
+                            "allow_in_bindings": 0,
+                            "preview_size": "medium"
                         }
                     ],
                     "min": "",
@@ -1813,5 +1919,5 @@
             "json"
         ]
     },
-    "modified": 1795942414
+    "modified": 1795975664
 }

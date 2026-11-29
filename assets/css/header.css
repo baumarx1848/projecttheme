@@ -1,24 +1,41 @@
 /*
  * Header
  */
-header {
-   /* background-color: rgb(255, 255, 255); actual header color */
-  display: flex;
-  justify-content: center;
+.site-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  position: center;
+  position: relative;
   width: 100%;
   z-index: 1000;
-  top: 0;
-  left: 0;
   padding: 1rem;
 }
 
+.header-wikipedia {
+  justify-self: start;
+  line-height: 0;
+}
+
+.header-wikipedia img {
+  display: block;
+  width: 3.5rem;
+  height: auto;
+}
+
+.site-branding {
+  grid-column: 2;
+  justify-self: center;
+  text-align: center;
+}
+
+#site-navigation {
+  grid-column: 3;
+  justify-self: end;
+}
 
 @media (min-width: 767px) {
-  header {
-    position: center;
-  padding: 2rem 3rem;
+  .site-header {
+    padding: 2rem 3rem;
   }
 }
 
@@ -38,3 +55,5 @@ header {
     width: min(200%, 283px);
   }
 }
+
+a:hover {color: #F3E0BD; text-decoration: none; }

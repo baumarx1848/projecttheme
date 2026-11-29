@@ -13,7 +13,8 @@ while (have_rows('page_modules')) : the_row();
   // Section-Optionen 
   $opts = [
     'name'       => get_row_layout(),
-    'container'  => get_sub_field('container') ?: 'container-lg',
+    'container' => get_sub_field('container')
+  ?: (get_row_layout() === 'article_header' ? 'none' : 'container-lg'),
     'padding_y'  => get_sub_field('padding_y') ?: 'py-5',
     'bg'         => get_sub_field('background') ?: 'none',
     'id'         => get_sub_field('id-anchor') ?: '',
@@ -89,6 +90,9 @@ while (have_rows('page_modules')) : the_row();
 
       case 'qiki_calling_to_action':
       get_template_part('template-parts/flex/layout', 'qiki-calling-to-action'); break;
+
+      case 'article_header':
+      get_template_part('template-parts/flex/layout', 'article-header'); break;
   }
 
   if (function_exists('section_close')) {

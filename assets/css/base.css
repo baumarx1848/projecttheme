@@ -109,6 +109,7 @@ a:hover {color: #C7A370; text-decoration: none; }
 width: 20%;
 }
 
+/* accordion !!!! */
 .accordion-body , .accordion-item /* contents of the accordeon */
 {
   background-color: rgb(18, 30, 54, 0);
@@ -199,13 +200,22 @@ width: 20%;
   text-align: left;
 }
 
+  .accordion-article-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
 .accordion-gallery {
+  margin: 0;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 34px;
-  margin-top: -15.5rem;
-  margin-right: 27.5rem;
-  color: #FEFEF6; /* description color */
+  color: #FEFEF6;
+}
+
+.accordion-gallery--see-also {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .accordion-gallery-item .accordion-article-image {
@@ -218,6 +228,7 @@ width: 20%;
     grid-template-columns: minmax(0, 1fr);
   }
 }
+/* accordion !!!! */
 
 .qiki_putting_up_image .container-lg {
   margin-top: -260px;
@@ -387,3 +398,27 @@ position: absolute;
   right: 0; /*stays glued to the edge */
   bottom: -48px;
   }
+
+  .col-lg-10 {
+  width:100%;
+}
+
+.article_header .img-fluid {
+  width: 100%;
+  height: auto;
+  display: block;
+  padding:0;
+  margin-top: -20px;
+}
+.article_header .row {
+  --bs-gutter-x: 0rem;
+}
+
+section.article_header.py-5 { /* section.componentname.py-5 */
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+section.akkordeon.py-5 {
+  padding-top: 0 !important;
+}

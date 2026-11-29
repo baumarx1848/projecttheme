@@ -1,5 +1,3 @@
-import './menu.js';
-
 class General {
 	constructor() {
 		this.testVariable = 'script working';

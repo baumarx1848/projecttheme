@@ -12,26 +12,23 @@
 <div id="page" class="site">
 
   <header id="masthead" class="site-header">
-    <div class="site-branding">
-      <h1>Welcome to Qikidepia</h1>
-      <h2> The free sister-encyclopedia that anyone can illustrate.<h2>
+    <a class="header-wikipedia"
+       href="https://en.wikipedia.org/"
+       aria-label="<?php esc_attr_e('Visit Wikipedia', 'projecttheme'); ?>">
+      <img src="<?php echo esc_url(get_theme_file_uri('assets/images/Wikipedia Hyperlink_Final.svg')); ?>" alt="">
+    </a>
 
+    <div class="site-branding">
+      <a href="<?php echo esc_url(home_url('/')); ?>" rel="home">
+        <h1>Welcome to Qikidepia</h1>
+      </a>
+      <h2>The free sister-encyclopedia that anyone can illustrate.</h2>
     </div><!-- .site-branding -->
 
     <nav id="site-navigation" class="main-navigation">
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-controls="menu-main"
-          aria-expanded="false"
-        >
-          <span class="menu-toggle-label"><?php esc_html_e( 'Menu', 'textdomaintomodify' ); ?></span>
-          <span class="menu-toggle-icon" aria-hidden="true">
-            <span></span>
-            <span></span>
-            <span></span>
-          </span>
-        </button>
+        <span class="header-hamburger" aria-hidden="true">
+          <img src="<?php echo esc_url(get_theme_file_uri('assets/images/Hamburger_Menu.svg')); ?>" alt="">
+        </span>
         <?php
         wp_nav_menu(
           array(
@@ -42,6 +39,7 @@
           )
         );
         ?>
+
     </nav><!-- #site-navigation -->
   </header><!-- #masthead -->
 

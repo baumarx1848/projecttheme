@@ -253,3 +253,108 @@ width: 20%;
 section.text_1col:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) {
   margin-top: -150px;
 } /* want to see our newest works? */
+
+/*** Image Slider ***/
+
+.section.image_slider .container-lg {
+max-width: 1500px;
+width: 100%;
+padding-inline: 0;
+margin-inline: auto;
+}
+.projecttheme-image-slider{
+max-width: 1500px;
+width: 100%;
+margin-inline: auto;
+}
+.projecttheme-image-slider .carousel-inner {
+  width: 120%;
+  aspect-ratio: auto;
+  overflow: hidden;
+  align-content: center;
+}
+
+.projecttheme-image-slider .carousel-item,
+.projecttheme-image-slider .carousel-item img {
+  height: 100%;
+}
+
+.projecttheme-image-slider .carousel-item img {
+  width: 288px;
+  height: 229px;
+  object-fit: cover;
+}
+
+.projecttheme-image-slider .carousel-item > .row {
+  flex-wrap: nowrap;
+  gap: 15px;
+  height: 229px;
+}
+
+.projecttheme-image-slider .carousel-item > .row > .col {
+  min-width: 0;
+  flex: 0 0 288px;
+  width: 288px;
+  height: 229px;
+}
+
+.projecttheme-image-slider .carousel-control-prev-icon {
+  background-image: url("../images/chevron-left.svg");
+}
+.projecttheme-image-slider .carousel-control-next-icon {
+  background-image: url("../images/chevron-right.svg");
+}
+
+.projecttheme-image-slider .carousel-control-prev-icon .carousel-control-next-icon {
+  display: block; 
+  width: 10rem;
+  height: 2rem;
+  opacity: 1;
+}
+.carousel-control-next-icon,
+.carousel-control-prev-icon { /* changing the size to something humane */
+  display:inline-block;
+  width:5rem;
+  height:5rem;
+  background-repeat:no-repeat;
+  background-position:50%;
+  background-size:100% 100%
+}
+
+.projecttheme-image-slider .carousel-control-prev-icon {
+  transform: translateX(-150px);
+}
+
+.projecttheme-image-slider .carousel-control-next-icon {
+  transform: translateX(150px); /* transform is quite literally a moving command. the more you learn. */
+}
+
+.projecttheme-image-slider .carousel-indicators {
+transform: translateY(50px);
+}
+.projecttheme-image-slider .carousel-indicators [data-bs-target]{
+background-color: #dbb989;
+}
+
+/* copilot hallucination that i hope works. its for the mascot to appear atop of the carousel */
+.slider-scene {
+  position: relative;
+}
+
+/* .qiki{
+  position: absolute;
+  z-index: 2;
+  top: 1rem;
+  right: 2%;
+  width: clamp(9rem, 22vw, 22rem);
+  height: auto;
+} */ /* i am an idiot who forgot they stylistically seperated the slider in two, thereby two qikis. still keeping the code though, might be useful.*/
+
+.qiki_eagerly_showing_off {
+  position: absolute;
+  z-index: 2;
+  top: 67.5rem;
+  right: 10%;
+  width: clamp(9rem, 22vw, 22rem);
+  height: auto;
+}

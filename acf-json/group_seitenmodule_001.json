@@ -785,6 +785,23 @@
                             "placeholder": "",
                             "prepend": "",
                             "append": ""
+                        },
+                        {
+                            "key": "field_6b0ac7cdfdcd9",
+                            "label": "Slider destination",
+                            "name": "destination",
+                            "aria-label": "",
+                            "type": "link",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "allow_in_bindings": 0
                         }
                     ],
                     "min": "",
@@ -1188,8 +1205,8 @@
                                 },
                                 {
                                     "key": "field_6afc42f6088a8",
-                                    "label": "Coverbild",
-                                    "name": "cover_image",
+                                    "label": "",
+                                    "name": "",
                                     "aria-label": "",
                                     "type": "image",
                                     "instructions": "",
@@ -1213,35 +1230,6 @@
                                     "mime_types": "",
                                     "allow_in_bindings": 0,
                                     "preview_size": "medium",
-                                    "parent_repeater": "field_acc_items"
-                                },
-                                {
-                                    "key": "field_acc_gallery",
-                                    "label": "Artikelbilder",
-                                    "name": "gallery",
-                                    "aria-label": "",
-                                    "type": "gallery",
-                                    "instructions": "",
-                                    "required": false,
-                                    "conditional_logic": false,
-                                    "wrapper": {
-                                        "width": "",
-                                        "class": "",
-                                        "id": ""
-                                    },
-                                    "return_format": "id",
-                                    "preview_size": "thumbnail",
-                                    "insert": "append",
-                                    "library": "all",
-                                    "min": 0,
-                                    "max": 0,
-                                    "min_width": 0,
-                                    "min_height": 0,
-                                    "min_size": 0,
-                                    "max_width": 0,
-                                    "max_height": 0,
-                                    "max_size": 0,
-                                    "mime_types": "",
                                     "parent_repeater": "field_acc_items"
                                 }
                             ],
@@ -1449,7 +1437,7 @@
                             "aria-label": "",
                             "type": "text",
                             "instructions": "",
-                            "required": 1,
+                            "required": 0,
                             "conditional_logic": 0,
                             "wrapper": {
                                 "width": "",
@@ -1594,6 +1582,75 @@
                     "acfe_flexible_settings": false,
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
+                },
+                "layout_6b0ab8c83cc76": {
+                    "key": "layout_6b0ab8c83cc76",
+                    "name": "qiki_eagerly_showing_off",
+                    "label": "Qiki_Eagerly_Showing_Off",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6b0ab8c83cc77",
+                            "label": "Image",
+                            "name": "image",
+                            "aria-label": "",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "uploader": "",
+                            "return_format": "id",
+                            "library": "all",
+                            "acfe_thumbnail": 0,
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "",
+                            "allow_in_bindings": 0,
+                            "preview_size": "medium"
+                        },
+                        {
+                            "key": "field_6b0ab8c83cc78",
+                            "label": "Summary",
+                            "name": "summary",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
                 }
             },
             "min": "",
@@ -1635,5 +1692,5 @@
             "json"
         ]
     },
-    "modified": 1794923289
+    "modified": 1795869484
 }

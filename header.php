@@ -22,6 +22,49 @@ if ( is_page('volunteer-page') ) {
   $header_wikipedia_image = 'assets/images/WIKIPEDIA_DONATION_HYPERLINK.svg';
   $header_wikipedia_url = 'https://donate.wikimedia.org';
 }
+
+if ( is_page('rubber-duck-article') ) {
+$header_title = 'Qikidepia- An article about Rubber Ducks!';
+$header_tagline = 'The free sister-encyclopedia that anyone can illustrate.';
+$header_wikipedia_image = 'assets/images/Wikipedia Hyperlink_Final.svg';
+$header_wikipedia_url = 'https://en.wikipedia.org/';
+}
+
+if ( is_page('blobject-article') ) {
+$header_title = 'Qikidepia- An article about Blobjects!';
+$header_tagline = 'The free sister-encyclopedia that anyone can illustrate.';
+$header_wikipedia_image = 'assets/images/Wikipedia Hyperlink_Final.svg';
+$header_wikipedia_url = 'https://en.wikipedia.org/';
+}
+
+if ( is_page('sweater-curse-article') ) {
+$header_title = 'Qikidepia- An article about The Sweater Curse!';
+$header_tagline = 'The free sister-encyclopedia that anyone can illustrate.';
+$header_wikipedia_image = 'assets/images/Wikipedia Hyperlink_Final.svg';
+$header_wikipedia_url = 'https://en.wikipedia.org/';
+}
+
+if ( is_page('imprint') ) {
+$header_title = 'Qikidepia- Imprint';
+$header_tagline = 'The free sister-encyclopedia that anyone can illustrate.';
+$header_wikipedia_image = 'assets/images/Wikipedia Hyperlink_Final.svg';
+$header_wikipedia_url = 'https://en.wikipedia.org/';
+}
+
+if ( is_page('missing-article') ) {
+$header_title = 'Qikidepia- An empty canvas!';
+$header_tagline = 'Perhaps you wouldd like to aid in filling it in?';
+$header_wikipedia_image = 'assets/images/Wikipedia Hyperlink_Final.svg';
+$header_wikipedia_url = 'https://en.wikipedia.org/';
+}
+
+if ( is_page('privacy-policy') ) {
+$header_title = 'Qikidepia- Its privacy policy!';
+$header_tagline = 'The free sister-encyclopedia that anyone can illustrate.';
+$header_wikipedia_image = 'assets/images/Wikipedia Hyperlink_Final.svg';
+$header_wikipedia_url = 'https://en.wikipedia.org/';
+}
+
 ?>
 
   <header id="masthead" class="site-header">

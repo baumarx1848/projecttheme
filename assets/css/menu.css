@@ -4,10 +4,11 @@
 .header-hamburger {
   display: block;
   position: absolute;
-  top: -35px;
+  top: 50%;
   right: 0;
   width: 3.5rem;
   height: 3.5rem;
+  transform: translateY(-50%);
   cursor: pointer;
 }
 
@@ -57,10 +58,10 @@
 
 @media (max-width: 767px) {
   #site-navigation {
-    grid-column: 1 / -1;
-    justify-self: stretch;
-    width: 100%;
-    margin-top: 1rem;
+    grid-column: 3;
+    justify-self: end;
+    width: auto;
+    margin-top: 0;
   }
 
   #site-navigation .main-menu {

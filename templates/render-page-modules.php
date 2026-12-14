@@ -8,7 +8,37 @@ if (!function_exists('have_rows') || !have_rows('page_modules')) {
   return;
 }
 
+$page_modules = get_field('page_modules') ?: [];
+$gallery_composition_starts = [];
+$gallery_composition_ends = [];
+$gallery_composition_layouts = [
+  'image_slider',
+  'text_1col',
+  'image_slider',
+  'qiki_eagerly_showing_off',
+];
+
+for ($i = 0; $i <= count($page_modules) - count($gallery_composition_layouts); $i++) {
+  $matches_gallery_composition = true;
+  foreach ($gallery_composition_layouts as $offset => $layout) {
+    if (($page_modules[$i + $offset]['acf_fc_layout'] ?? '') !== $layout) {
+      $matches_gallery_composition = false;
+      break;
+    }
+  }
+
+  if ($matches_gallery_composition) {
+    $gallery_composition_starts[$i + 1] = true;
+    $gallery_composition_ends[$i + count($gallery_composition_layouts)] = true;
+  }
+}
+
 while (have_rows('page_modules')) : the_row();
+  $row_index = get_row_index();
+
+  if (isset($gallery_composition_starts[$row_index])) {
+    echo '<div class="qiki-gallery-composition">';
+  }
 
   // Section-Optionen 
   $opts = [
@@ -103,6 +133,10 @@ while (have_rows('page_modules')) : the_row();
   } else {
     if ($opts['container'] !== 'none') echo '</div>';
     echo '</section>';
+  }
+
+  if (isset($gallery_composition_ends[$row_index])) {
+    echo '</div>';
   }
 
 endwhile;

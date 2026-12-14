@@ -23,42 +23,42 @@ if ( is_page('volunteer-page') ) {
   $header_wikipedia_url = 'https://donate.wikimedia.org';
 }
 
-if ( is_page('rubber-duck-article') ) {
+if ( is_page('an-article-about-rubber-ducks') ) {
 $header_title = 'Qikidepia- An article about Rubber Ducks!';
 $header_tagline = 'The free sister-encyclopedia that anyone can illustrate.';
 $header_wikipedia_image = 'assets/images/Wikipedia Hyperlink_Final.svg';
 $header_wikipedia_url = 'https://en.wikipedia.org/';
 }
 
-if ( is_page('blobject-article') ) {
+if ( is_page('an-article-about-blobjects') ) {
 $header_title = 'Qikidepia- An article about Blobjects!';
 $header_tagline = 'The free sister-encyclopedia that anyone can illustrate.';
 $header_wikipedia_image = 'assets/images/Wikipedia Hyperlink_Final.svg';
 $header_wikipedia_url = 'https://en.wikipedia.org/';
 }
 
-if ( is_page('sweater-curse-article') ) {
-$header_title = 'Qikidepia- An article about The Sweater Curse!';
+if ( is_page('an-article-about-the-sweater-curse') ) {
+$header_title = 'Qikidepia- An article for The Sweater Curse!';
 $header_tagline = 'The free sister-encyclopedia that anyone can illustrate.';
 $header_wikipedia_image = 'assets/images/Wikipedia Hyperlink_Final.svg';
 $header_wikipedia_url = 'https://en.wikipedia.org/';
 }
 
 if ( is_page('imprint') ) {
-$header_title = 'Qikidepia- Imprint';
+$header_title = 'Qikidepia- Its Imprint';
 $header_tagline = 'The free sister-encyclopedia that anyone can illustrate.';
 $header_wikipedia_image = 'assets/images/Wikipedia Hyperlink_Final.svg';
 $header_wikipedia_url = 'https://en.wikipedia.org/';
 }
 
-if ( is_page('missing-article') ) {
+if ( is_page('a-missing-article') ) {
 $header_title = 'Qikidepia- An empty canvas!';
-$header_tagline = 'Perhaps you wouldd like to aid in filling it in?';
+$header_tagline = 'Would you like to help by painting it in?';
 $header_wikipedia_image = 'assets/images/Wikipedia Hyperlink_Final.svg';
 $header_wikipedia_url = 'https://en.wikipedia.org/';
 }
 
-if ( is_page('privacy-policy') ) {
+if ( is_page('our-privacy-policy') ) {
 $header_title = 'Qikidepia- Its privacy policy!';
 $header_tagline = 'The free sister-encyclopedia that anyone can illustrate.';
 $header_wikipedia_image = 'assets/images/Wikipedia Hyperlink_Final.svg';
